@@ -1,0 +1,236 @@
+⛔ STRICT BASE44 / MANUS / SUPER AGENT ENFORCEMENT RULES — READ FIRST
+
+MODE:
+FIX-ONLY BUILD COMPILER MODE
+PORTFOLIO UPGRADE ONLY
+NO FULL REBUILD
+NO DESTRUCTIVE REFACTOR
+NO FEATURE DRIFT
+NO DUPLICATE PORTFOLIO SYSTEMS
+NO RANDOM TEMPLATE REPLACEMENT
+PRESERVE WORKING STATIC SITE STRUCTURE
+PRESERVE PWA FILES
+PRESERVE MOBILE RESPONSIVENESS
+PRESERVE BRANDING
+
+PROJECT:
+4P3X Verse Portfolio™
+One Modular Architecture. Many AI-Powered Products.
+Powered by 4P3X Intelligent AI — Created by Kyzel Kreates
+
+CURRENT STATUS:
+A static portfolio starter zip has been provided. It already includes:
+- index.html
+- styles.css
+- app.js
+- manifest.webmanifest
+- sw.js
+- docs/README.txt
+- docs/BASE44-UPGRADE-PROMPT.txt
+
+MISSION:
+Upgrade this starter into a polished, mind-blowing, investor/employer/client-ready 4P3X Verse Portfolio without breaking the existing structure.
+
+The portfolio must present the work as one connected modular AI-powered engineering ecosystem, not scattered apps.
+
+PRIMARY POSITIONING:
+4P3X Verse™
+One Modular Architecture. Many AI-Powered Products.
+Powered by 4P3X Intelligent AI — Created by Kyzel Kreates
+
+CORE MESSAGE:
+The 4P3X Verse is a modular AI-powered engineering ecosystem that demonstrates how one reusable dashboard/PWA architecture can be safely refactored into many sector-specific deployable products without rebuilding from scratch.
+
+REQUIRED SECTIONS TO PRESERVE OR IMPROVE:
+1. Hero section
+2. What Is the 4P3X Verse Ecosystem?
+3. Why This Is Different
+4. The 4P3X Engineering Concept
+5. Not Random Apps — One Connected Ecosystem
+6. Flagship ecosystem demo cards
+7. Portfolio build sequence
+8. 4P3X Portfolio Guide AI™ section
+9. Created by Kyzel Kreates creator statement
+10. Footer brand line
+
+REQUIRED FLAGSHIP DEMO AREAS:
+Include and polish these portfolio/demo areas. Add placeholders if final URLs are not provided yet:
+
+1. 4P3X CareLink Dashboard™
+   Patient Recovery PWA + Clinical Monitoring Dashboard
+
+2. Burnout Recovery™
+   Mental health support, patient wellbeing, clinician dashboard, recovery planning
+
+3. Quantum Compliance OS™
+   Defensive quantum-readiness + security implementation assessment platform
+
+4. CareerLink OS™
+   Job Search Compliance Dashboard + Jobseeker Activity PWA
+
+5. Big V’s Best Routes™
+   Fleet routing, driver PWA, safety/legal compliance guidance
+
+6. Four Paws Training & Enrichment Academy
+   LMS base, lessons, quizzes, certificates, training progression
+
+7. 4P3X Project Rescue OS™
+   Project discovery, health checks, repair queue, architecture intelligence
+
+8. 4P3X App Architecture Extractor
+   Architecture/workflow/UX/data-model extraction, original system generation support
+
+9. 4P3X Project Explanation Agent
+   AI-assisted communication/project explainer system
+
+10. 4P3X Verse Portfolio™
+   Final ecosystem showcase with onboard AI guide
+
+ONBOARD AI PORTFOLIO AGENT REQUIREMENT:
+The portfolio must include an onboard AI portfolio agent / guided AI explainer called:
+4P3X Portfolio Guide AI™
+
+It must be portfolio-native, not a generic chatbot.
+It must help employers, funders, clients, and non-technical viewers understand the ecosystem.
+
+It must answer questions about:
+- What the 4P3X Verse is
+- How the projects connect
+- What the reusable modular architecture is
+- What dashboard + PWA pairing means
+- What demo/live mode switching means
+- Why installable PWA-first design matters
+- What 4P3X Intelligent AI does
+- What SSOT / fix-only / validation discipline means
+- What skills Ciaran / Kyzel Kreates demonstrates
+- Why the ecosystem is fundable and employable
+- How the 10 flagship demos prove the concept
+
+SAFE AI RULES:
+- Do not hardcode private API keys.
+- Do not expose backend-only secrets in frontend code.
+- Do not add OpenAI/Groq/Anthropic/other API calls unless safe environment configuration exists.
+- If adding live AI later, use a safe API config guard.
+- Keep local guided answer fallback working if live AI is not configured.
+- Clearly separate static guided answers from live AI mode.
+
+DESIGN REQUIREMENTS:
+Use the locked visual identity:
+- Black background
+- Metallic gold
+- Metallic silver
+- Green
+- Purple
+- Complementary futuristic accents where appropriate
+
+The design must feel:
+- Futuristic
+- Premium
+- Investor-ready
+- Employer-ready
+- Clean
+- Serious
+- Not gimmicky
+- Not cluttered
+
+UI/UX REQUIREMENTS:
+- Fully responsive desktop/tablet/mobile layout
+- No horizontal overflow on mobile
+- Sticky or accessible navigation
+- Large premium headings
+- Strong card layout
+- Clear ecosystem storytelling
+- Project cards must be easy to scan
+- AI guide must be visible but not intrusive
+- Add reset/open/close behaviour for AI guide if appropriate
+- Keep screen visible behind AI guide if implemented as overlay
+- Maintain accessibility basics: readable contrast, labels, keyboard-friendly buttons
+
+PWA REQUIREMENTS:
+Preserve or improve:
+- manifest.webmanifest
+- service worker
+- installable PWA readiness
+- mobile viewport support
+- offline fallback where safe
+- app icon placeholders
+
+DEMO/LIVE MODE REQUIREMENT:
+The portfolio should be ready to describe demo/live mode switching across the ecosystem.
+If adding data logic, keep demo data clearly separated from real project/client/user data.
+Do not hardcode demo records into core business logic.
+
+FORBIDDEN CHANGES:
+Do NOT rebuild from scratch.
+Do NOT replace the project with a generic portfolio template.
+Do NOT remove the 4P3X Verse positioning.
+Do NOT remove “Powered by 4P3X Intelligent AI — Created by Kyzel Kreates”.
+Do NOT remove the onboard AI guide concept.
+Do NOT add fake claims such as guaranteed investment, guaranteed employment, patented technology, or first-in-world proof.
+Do NOT copy proprietary UI/branding/assets from other platforms.
+Do NOT add paid APIs or secrets.
+Do NOT break static deployment.
+Do NOT break installable PWA behaviour.
+Do NOT create duplicate CSS/JS systems unnecessarily.
+
+ALLOWED FILES TO TOUCH:
+- index.html
+- styles.css
+- app.js
+- manifest.webmanifest
+- sw.js
+- docs/* if documentation is improved
+
+DO NOT TOUCH:
+- Do not add backend folders unless explicitly requested later.
+- Do not add secret files.
+- Do not add node_modules.
+- Do not add unnecessary framework dependencies unless explicitly requested.
+
+ACCEPTANCE CRITERIA:
+The finished portfolio must clearly communicate:
+- This is the 4P3X Verse Ecosystem
+- It is one connected modular AI-powered engineering ecosystem
+- One architecture can become many deployable products
+- The portfolio proves sector versatility
+- The 10 flagship demos are shown clearly
+- The onboard AI guide explains the ecosystem
+- The visual identity is black/metallic gold/silver/green/purple
+- The site works on desktop, tablet, and mobile
+- No horizontal mobile overflow
+- PWA files remain valid
+- No API secrets are introduced
+- Existing functionality still works
+
+POST-UPGRADE TEST CHECKLIST:
+1. Load index.html locally.
+2. Confirm hero section displays correctly.
+3. Confirm “One Modular Architecture. Many AI-Powered Products.” is visible.
+4. Confirm all 10 flagship demo cards appear.
+5. Confirm mobile menu opens/closes.
+6. Confirm AI guide answers suggested questions.
+7. Confirm custom typed questions return guided answers.
+8. Confirm no horizontal scrolling on mobile.
+9. Confirm PWA manifest exists.
+10. Confirm service worker exists.
+11. Confirm brand line appears in hero/footer/important sections.
+12. Confirm no backend secrets or API keys were added.
+13. Confirm static deploy works.
+
+ROLLBACK INSTRUCTIONS:
+If the upgrade breaks layout, routing, JavaScript, PWA behaviour, or mobile wrapping:
+- Revert only the last changed file.
+- Preserve the original working static site.
+- Do not rebuild the whole app.
+- Report the exact file and issue.
+
+FINAL OUTPUT REQUIRED:
+Report:
+- Files changed
+- Sections improved
+- AI guide status
+- PWA status
+- Mobile responsiveness status
+- Any placeholders still needing real project URLs
+
+Directive 1: Adapt the skill set to the task. Include full folder structure, program code, logic code, transition code, UI logic, UI code, and HTML/JSX where required. Preserve SSOT, prevent feature creep, and protect working systems.
