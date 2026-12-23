@@ -54,7 +54,7 @@
 - Label: Guided portfolio AI explainer — no live backend
 
 ## Section 11: Contact/CTA
-- Email: kyzelkreates@gmail.com
+- Email: contact@kyzelkreates.co.uk
 - Brand footer line: Powered by 4P3X Intelligent AI — Created by Kyzel Kreates
 
 ## Placeholders Still Needed

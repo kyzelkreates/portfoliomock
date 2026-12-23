@@ -1,7 +1,7 @@
 // 4P3X Verse Portfolio — Service Worker
 // Powered by 4P3X Intelligent AI — Created by Kyzel Kreates
 
-const CACHE_NAME = '4p3x-verse-v2';
+const CACHE_NAME = '4p3x-verse-v2-contact35';
 const ASSETS = [
   './',
   './index.html',
